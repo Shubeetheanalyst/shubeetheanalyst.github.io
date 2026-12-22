@@ -15,6 +15,24 @@
   });
   $$('.nav-links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }));
 
+  // Theme toggle, reading progress, back to top
+  const root = document.documentElement, themeBtn = $('.theme-btn'), meta = $('meta[name=theme-color]');
+  const paint = () => { if (meta) meta.content = root.dataset.theme === 'light' ? '#F6F8FD' : '#070B18'; };
+  paint();
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; paint();
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  });
+  const bar = $('.progress'), up = $('.to-top');
+  const onMove = () => {
+    const max = root.scrollHeight - innerHeight;
+    if (bar) bar.style.setProperty('--p', max > 0 ? scrollY / max : 0);
+    if (up) up.classList.toggle('show', scrollY > 700);
+  };
+  onMove(); addEventListener('scroll', onMove, { passive: true });
+  if (up) up.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+  const t = (k, en) => window.__t ? window.__t(k, en) : en;
+
   // Reveal on scroll, with a small stagger inside grids
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => {
@@ -67,8 +85,8 @@
     if (d.website) return; // bot honeypot
     let bad = false;
     $$('[required]', form).forEach(el => { const v = el.value.trim(); const ok = v && (el.type !== 'email' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)); el.classList.toggle('invalid', !ok); if (!ok) bad = true; });
-    if (bad) { setNote('Please add your name, a valid email and a short message.', 'err'); return; }
-    btn.disabled = true; const label = btn.textContent; btn.textContent = 'Sending…'; setNote('');
+    if (bad) { setNote(t('m.bad', 'Please add your name, a valid email and a short message.'), 'err'); return; }
+    btn.disabled = true; const label = btn.innerHTML; btn.textContent = t('m.sending', 'Sending…'); setNote('');
     const message = `Name: ${d.name}\nEmail: ${d.email}\nCompany: ${d.company || '-'}\nBudget: ${d.budget || '-'}\n\n${d.message}`;
     try {
       const res = await fetch('https://api.web3forms.com/submit', {
@@ -78,12 +96,12 @@
       });
       const out = await res.json().catch(() => ({}));
       if (!res.ok || !out.success) throw new Error(out.message || 'Send failed');
-      form.reset(); setNote('Thanks! Your message is in. I will reply within 24 hours.', 'ok');
+      form.reset(); setNote(t('m.ok', 'Thanks! Your message is in. I will reply within 24 hours.'), 'ok');
       if (window.gtag) gtag('event', 'generate_lead');
     } catch (err) {
       const mail = `mailto:hafizsohaib478@gmail.com?subject=${encodeURIComponent('Automation project: ' + d.name)}&body=${encodeURIComponent(message)}`;
       note.className = 'form-note err';
-      note.innerHTML = 'The form could not send just now. <a href="' + mail + '" style="text-decoration:underline">Email me directly</a> and your message will be filled in.';
-    } finally { btn.disabled = false; btn.textContent = label; }
+      note.innerHTML = t('m.fail', 'The form could not send just now.') + ' <a href="' + mail + '" style="text-decoration:underline">' + t('m.mail', 'Email me directly') + '</a>';
+    } finally { btn.disabled = false; btn.innerHTML = label; }
   });
 })();
