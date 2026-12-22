@@ -316,3 +316,4 @@ h1,h2,h3{overflow-wrap:break-word}
 .timeline{grid-template-columns:minmax(0,1fr)}
 .t-item h4{overflow-wrap:break-word;hyphens:auto}
 @media (max-width:480px){.about-id{flex-direction:column;align-items:flex-start}.t-item{grid-template-columns:48px 1fr}}
+@media (max-width:760px){.c2{display:none}.c1{bottom:58px}}
