@@ -50,15 +50,16 @@
   }
 
   // Project filters
-  $$('.chip').forEach(chip => chip.addEventListener('click', () => {
-    $$('.chip').forEach(c => c.classList.toggle('active', c === chip));
+  $$('.chip[data-filter]').forEach(chip => chip.addEventListener('click', () => {
+    $$('.chip[data-filter]').forEach(c => c.classList.toggle('active', c === chip));
     const f = chip.dataset.filter;
     $$('.project').forEach(p => p.classList.toggle('hide', f !== 'all' && p.dataset.cat !== f));
   }));
 
   // Contact form -> Web3Forms (delivers to the inbox); mailto fallback if the service fails
   const WEB3FORMS_KEY = '8c225c36-4bae-40a3-8fd8-8a213fb517c9';
-  const form = $('#lead-form'), note = $('.form-note', form), btn = $('button[type=submit]', form);
+  const form = $('#lead-form'); if (!form) return;
+  const note = $('.form-note', form), btn = $('button[type=submit]', form);
   const setNote = (msg, cls) => { note.textContent = msg; note.className = 'form-note ' + (cls || ''); };
   form.addEventListener('submit', async e => {
     e.preventDefault();
