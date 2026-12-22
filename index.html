@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,6 +10,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://shubeetheanalyst.github.io/">
 <meta name="theme-color" content="#070B18">
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shubeetheanalyst.github.io/">
@@ -27,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 
 <script type="application/ld+json">
 {
@@ -39,13 +40,15 @@
       "name": "Muhammad Sohaib",
       "jobTitle": "AI Automation Developer",
       "url": "https://shubeetheanalyst.github.io/",
-      "image": "https://shubeetheanalyst.github.io/assets/img/og-image.jpg",
+      "image": "https://shubeetheanalyst.github.io/assets/img/sohaib.webp",
       "email": "mailto:hafizsohaib478@gmail.com",
       "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+      "knowsLanguage": ["English", "Urdu"],
       "knowsAbout": ["n8n", "AI agents", "Voice AI", "Workflow automation", "Lead generation automation", "OpenAI", "Google Gemini", "Groq", "Python", "SQL", "Power BI"],
       "sameAs": [
         "https://www.linkedin.com/in/muhammadsohaib-ai/",
-        "https://github.com/Shubeetheanalyst"
+        "https://github.com/Shubeetheanalyst",
+        "https://www.fiverr.com/shubetheanalyst"
       ]
     },
     {
@@ -56,7 +59,7 @@
       "image": "https://shubeetheanalyst.github.io/assets/img/og-image.jpg",
       "description": "AI agents, n8n workflow automation, Voice AI agents, lead generation and document automation for growing businesses.",
       "founder": { "@id": "https://shubeetheanalyst.github.io/#person" },
-      "areaServed": ["Saudi Arabia", "United Arab Emirates", "Canada", "United States", "United Kingdom", "Pakistan"],
+      "areaServed": ["Saudi Arabia", "United Arab Emirates", "Canada", "United States", "United Kingdom", "Germany", "Netherlands", "France", "Pakistan"],
       "serviceType": ["AI agent development", "n8n workflow automation", "Voice AI agents", "Lead generation automation", "Invoice and document automation", "AI content automation"],
       "priceRange": "$$"
     },
@@ -66,7 +69,7 @@
         { "@type": "Question", "name": "What kind of work can you automate?", "acceptedAnswer": { "@type": "Answer", "text": "Anything repetitive that moves data between tools: lead finding and outreach, qualifying inbound calls with a Voice AI agent, invoice and document processing, reporting, CRM updates, content creation and internal alerts." } },
         { "@type": "Question", "name": "Why n8n instead of Zapier or Make?", "acceptedAnswer": { "@type": "Answer", "text": "n8n can be self-hosted, handles complex logic and AI agents well, and has no per-task pricing, so automations stay affordable as volume grows. If you already use Zapier or Make, I can work with that too." } },
         { "@type": "Question", "name": "How long does a typical automation take?", "acceptedAnswer": { "@type": "Answer", "text": "A focused workflow usually takes a few days to two weeks, depending on how many tools it touches. You get a fixed timeline and quote after the free audit." } },
-        { "@type": "Question", "name": "Do you work with clients in Saudi Arabia, the UAE, Canada and the US?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I work remotely with clients across the Gulf, North America and Europe, and keep overlapping hours for calls." } },
+        { "@type": "Question", "name": "Do you work with clients in Saudi Arabia, the UAE, Canada, the US and Europe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I work remotely with clients across the Gulf, North America and Europe, and keep overlapping hours for calls." } },
         { "@type": "Question", "name": "How much does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Every project gets a fixed quote after a free 30-minute automation audit, so you know the cost and the expected time saved before anything is built." } },
         { "@type": "Question", "name": "Is my data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Automations run on your own accounts and, where possible, your own n8n server. Credentials stay with you, and access is limited to what each workflow needs." } }
       ]
@@ -76,7 +79,8 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
 <div class="cursor-glow" aria-hidden="true"></div>
 
 <header class="nav" id="top">
@@ -85,14 +89,27 @@
       <span class="brand-mark">MS</span><span class="brand-name">Muhammad Sohaib</span>
     </a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
-      <a href="#process">Process</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#stack" data-i18n="nav.stack">Stack</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
     </nav>
-    <a href="#contact" class="btn btn-sm btn-primary nav-cta">Book a free audit</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="nav-tools">
+      <div class="lang" data-lang-menu>
+        <button class="icon-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Change language"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span class="lang-code">EN</span></button>
+        <ul class="lang-list" role="menu">
+          <li><button role="menuitem" data-set-lang="en">English</button></li>
+          <li><button role="menuitem" data-set-lang="ar">العربية</button></li>
+          <li><button role="menuitem" data-set-lang="fr">Français</button></li>
+          <li><button role="menuitem" data-set-lang="de">Deutsch</button></li>
+          <li><button role="menuitem" data-set-lang="nl">Nederlands</button></li>
+        </ul>
+      </div>
+      <button class="icon-btn theme-btn" aria-label="Switch light or dark mode"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+      <a href="#contact" class="btn btn-sm btn-primary nav-cta" data-i18n="nav.cta">Book a free audit</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
@@ -101,46 +118,27 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow reveal"><span class="dot"></span> AI Automation Developer · n8n Expert · Available for projects</p>
-        <h1 class="reveal">I build <span class="grad">AI agents & automations</span> that give your team its time back.</h1>
-        <p class="lead reveal">From Voice AI agents that qualify leads to n8n workflows that process an invoice in under 30 seconds. Built for growing businesses in Saudi Arabia, the UAE, Canada and the US.</p>
+        <p class="eyebrow reveal"><span class="dot"></span> <span data-i18n="hero.eyebrow">AI Automation Developer · n8n Expert · Available for projects</span></p>
+        <h1 class="reveal" data-i18n-html="hero.h1">I build <span class="grad">AI agents &amp; automations</span> that give your team its time back.</h1>
+        <p class="lead reveal" data-i18n="hero.lead">From Voice AI agents that qualify leads to n8n workflows that process an invoice in under 30 seconds. Built for growing businesses in the Gulf, North America and Europe.</p>
         <div class="hero-cta reveal">
-          <a href="#contact" class="btn btn-primary">Book a free automation audit <span aria-hidden="true">→</span></a>
-          <a href="#work" class="btn btn-ghost">See the work</a>
+          <a href="#contact" class="btn btn-primary"><span data-i18n="hero.cta1">Book a free automation audit</span> <span class="arr" aria-hidden="true">→</span></a>
+          <a href="#work" class="btn btn-ghost" data-i18n="hero.cta2">See the work</a>
         </div>
         <ul class="trust reveal" aria-label="Highlights">
-          <li><span class="star">★★★★★</span> 5-star rated on Fiverr</li>
-          <li>4+ years in data &amp; analytics</li>
-          <li>n8n · OpenAI · Gemini · Groq</li>
+          <li><a href="https://www.fiverr.com/shubetheanalyst" target="_blank" rel="noopener"><span class="star">★★★★★</span> <span data-i18n="hero.t1">5.0 rated on Fiverr</span></a></li>
+          <li data-i18n="hero.t2">5 years building automations</li>
+          <li data-i18n="hero.t3">I work in English &amp; Urdu</li>
         </ul>
       </div>
 
-      <div class="hero-visual reveal" aria-hidden="true">
-        <div class="flow-card">
-          <div class="flow-head"><span class="pill live">● Live</span><span class="mono">lead-to-meeting.workflow</span></div>
-          <svg viewBox="0 0 460 330" class="flow-svg">
-            <defs>
-              <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#4F8BFF"/><stop offset="1" stop-color="#8B6CFF"/></linearGradient>
-            </defs>
-            <path class="wire" d="M90 70 C 160 70, 160 165, 230 165"/>
-            <path class="wire" d="M90 165 L 230 165"/>
-            <path class="wire" d="M90 260 C 160 260, 160 165, 230 165"/>
-            <path class="wire" d="M290 165 C 340 165, 340 80, 380 80"/>
-            <path class="wire" d="M290 165 L 380 165"/>
-            <path class="wire" d="M290 165 C 340 165, 340 250, 380 250"/>
-            <g class="node" transform="translate(30,45)"><rect width="60" height="50" rx="12"/><text x="30" y="31">Form</text></g>
-            <g class="node" transform="translate(30,140)"><rect width="60" height="50" rx="12"/><text x="30" y="31">Email</text></g>
-            <g class="node" transform="translate(30,235)"><rect width="60" height="50" rx="12"/><text x="30" y="31">Call</text></g>
-            <g class="node core" transform="translate(220,125)"><rect width="80" height="80" rx="18"/><text x="40" y="38">AI</text><text x="40" y="56" class="sub">agent</text></g>
-            <g class="node" transform="translate(380,55)"><rect width="66" height="50" rx="12"/><text x="33" y="31">CRM</text></g>
-            <g class="node" transform="translate(380,140)"><rect width="66" height="50" rx="12"/><text x="33" y="31">Sheets</text></g>
-            <g class="node" transform="translate(380,225)"><rect width="66" height="50" rx="12"/><text x="33" y="31">Meeting</text></g>
-          </svg>
-          <div class="flow-log mono">
-            <div><span class="ok">✓</span> Lead qualified · score 8/10</div>
-            <div><span class="ok">✓</span> CRM updated · meeting booked</div>
-            <div><span class="ok">✓</span> Summary sent to Telegram</div>
-          </div>
+      <div class="hero-visual reveal">
+        <div class="portrait">
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <img src="assets/img/sohaib.webp?v=2" alt="Muhammad Sohaib, AI automation developer" width="800" height="1000" fetchpriority="high">
+          <div class="float-chip c1" aria-hidden="true"><span class="ok">✓</span> <span data-i18n="hero.c1">Lead qualified · meeting booked</span></div>
+          <div class="float-chip c2" aria-hidden="true"><b>200+</b> <span data-i18n="hero.c2">AI designs shipped</span></div>
+          <div class="float-chip c3" aria-hidden="true"><span class="pill live">● Live</span> <span class="mono">n8n</span></div>
         </div>
       </div>
     </div>
@@ -148,19 +146,16 @@
 
   <!-- STACK MARQUEE -->
   <section class="marquee" aria-label="Tools I work with">
-    <div class="marquee-track">
-      <span>n8n</span><span>OpenAI</span><span>Google Gemini</span><span>Groq</span><span>Retell AI</span><span>LlamaIndex</span><span>Apollo.io</span><span>Google Workspace</span><span>Telegram</span><span>LinkedIn API</span><span>Python</span><span>SQL</span><span>Power BI</span><span>REST APIs</span><span>Webhooks</span>
-      <span>n8n</span><span>OpenAI</span><span>Google Gemini</span><span>Groq</span><span>Retell AI</span><span>LlamaIndex</span><span>Apollo.io</span><span>Google Workspace</span><span>Telegram</span><span>LinkedIn API</span><span>Python</span><span>SQL</span><span>Power BI</span><span>REST APIs</span><span>Webhooks</span>
-    </div>
+    <div class="marquee-track"><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF91AC"><path fill="currentColor" d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg>n8n</span><span class="tool"><span class="mono-logo" aria-hidden="true">AI</span>OpenAI</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#8E75B2"><path fill="currentColor" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>Google Gemini</span><span class="tool"><span class="mono-logo" aria-hidden="true">Gq</span>Groq</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#1FB8CD"><path fill="currentColor" d="M22.3977 7.0896h-2.3106V.0676l-7.5094 6.3542V.1577h-1.1554v6.1966L4.4904 0v7.0896H1.6023v10.3976h2.8882V24l6.932-6.3591v6.2005h1.1554v-6.0469l6.9318 6.1807v-6.4879h2.8882V7.0896zm-3.4657-4.531v4.531h-5.355l5.355-4.531zm-13.2862.0676 4.8691 4.4634H5.6458V2.6262zM2.7576 16.332V8.245h7.8476l-6.1149 6.1147v1.9723H2.7576zm2.8882 5.0404v-3.8852h.0001v-2.6488l5.7763-5.7764v7.0111l-5.7764 5.2993zm12.7086.0248-5.7766-5.1509V9.0618l5.7766 5.7766v6.5588zm2.8882-5.0652h-1.733v-1.9723L13.3948 8.245h7.8478v8.087z"/></svg>Perplexity</span><span class="tool"><span class="mono-logo" aria-hidden="true">Re</span>Retell AI</span><span class="tool"><span class="mono-logo" aria-hidden="true">Li</span>LlamaIndex</span><span class="tool"><span class="mono-logo" aria-hidden="true">Ap</span>Apollo.io</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#34A853"><path fill="currentColor" d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg>Google Sheets</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#EA4335"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>Gmail</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#4285F4"><path fill="currentColor" d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"/></svg>Google Drive</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#26A5E4"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#25D366"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF7A59"><path fill="currentColor" d="M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z"/></svg>HubSpot</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#3448C5"><path fill="currentColor" d="M24 14.8598c0 2.1729-1.3757 3.974-3.5903 4.6996l-.0995.0318V17.989c1.3777-.5805 2.1869-1.7275 2.1869-3.1291-.0072-2-1.6087-3.6288-3.6082-3.6699h-.5964l-.1432-.5686c-.7025-2.8996-3.2886-4.9489-6.2721-4.97a6.3915 6.3915 0 0 0-5.811 3.664l-.1828.3757-.4175.0437a4.4311 4.4311 0 0 0-3.3052 2.088c-1.2803 2.0856-.6274 4.8143 1.4583 6.0947v1.6897h-.01l-.149-.0675a5.9402 5.9402 0 0 1-3.3658-4.3494c-.5787-3.2291 1.57-6.3161 4.7991-6.8948a7.8766 7.8766 0 0 1 6.9839-4.149c3.4724.025 6.535 2.28 7.5901 5.5883 2.5789.3366 4.5138 2.5245 4.5327 5.1251zm-15.3176-1.322h.5647a.0656.0656 0 0 0 .0457-.1113L7.084 11.2158l-.0007-.0007a.0656.0656 0 0 0-.0927.0007L4.78 13.4265a.0656.0656 0 0 0 .0477.1113h.5566a.0656.0656 0 0 1 .0657.0656v5.0574c0 .6588.534 1.1928 1.1928 1.1928H9.247a.0656.0656 0 0 0 .0457-.1113l-.33-.33a1.1928 1.1928 0 0 1-.348-.839v-4.97a.0676.0676 0 0 1 .0676-.0655zm9.769 2.5466h.5667a.0655.0655 0 0 0 .0457-.1133l-2.2107-2.2087-.0015-.0015a.0636.0636 0 0 0-.0899.0015L14.551 15.971a.0657.0657 0 0 0 .0457.1133h.5567a.0656.0656 0 0 1 .0656.0656v2.5108c0 .6588.534 1.1928 1.1928 1.1928h2.6063a.0655.0655 0 0 0 .0457-.1113l-.33-.33a1.1928 1.1928 0 0 1-.348-.839V16.15a.0656.0656 0 0 1 .0657-.0656zm-4.8844-1.2743h.5646a.0656.0656 0 0 0 .0477-.1114l-2.2107-2.2027-.0006-.0006a.0656.0656 0 0 0-.0928.0006l-2.2087 2.2068a.0656.0656 0 0 0 .0457.1113h.5626a.0676.0676 0 0 1 .0657.0676v3.7791c0 .6588.534 1.1928 1.1928 1.1928h2.5983a.0656.0656 0 0 0 .0477-.1113l-.332-.33a1.193 1.193 0 0 1-.346-.839v-3.6956c0-.0366.0291-.0665.0657-.0676z"/></svg>Cloudinary</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1.371 5.476L11.943 0l10.686 5.476-10.686 5.495zm3.36 4.81l7.212 3.547 7.288-3.547 3.398 1.655-10.686 5.202L1.371 11.94zm0 6.171l7.212 3.911 7.288-3.91 3.398 1.815L11.943 24 1.371 18.273z"/></svg>Buffer</span><span class="tool"><span class="mono-logo" aria-hidden="true">in</span>LinkedIn API</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#3776AB"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg>Python</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#4169E1"><path fill="currentColor" d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></svg>PostgreSQL</span><span class="tool"><span class="mono-logo" aria-hidden="true">BI</span>Power BI</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF4F00"><path fill="currentColor" d="M4.157 0A4.151 4.151 0 0 0 0 4.161v15.678A4.151 4.151 0 0 0 4.157 24h15.682A4.152 4.152 0 0 0 24 19.839V4.161A4.152 4.152 0 0 0 19.839 0H4.157Zm10.61 8.761h.03a.577.577 0 0 1 .23.038.585.585 0 0 1 .201.124.63.63 0 0 1 .162.431.612.612 0 0 1-.162.435.58.58 0 0 1-.201.128.58.58 0 0 1-.23.042.529.529 0 0 1-.235-.042.585.585 0 0 1-.332-.328.559.559 0 0 1-.038-.235.613.613 0 0 1 .17-.431.59.59 0 0 1 .405-.162Zm2.853 1.572c.03.004.061.004.095.004.325-.011.646.064.937.219.238.144.431.355.552.609.128.279.189.582.185.888v.193a2 2 0 0 1 0 .219h-2.498c.003.227.075.45.204.642a.78.78 0 0 0 .646.265.714.714 0 0 0 .484-.136.642.642 0 0 0 .23-.318l.915.257a1.398 1.398 0 0 1-.28.537c-.14.159-.321.284-.521.355a2.234 2.234 0 0 1-.836.136 1.923 1.923 0 0 1-1.001-.245 1.618 1.618 0 0 1-.665-.703 2.221 2.221 0 0 1-.227-1.036 1.95 1.95 0 0 1 .48-1.398 1.9 1.9 0 0 1 1.3-.488Zm-9.607.023c.162.004.325.026.48.079.207.065.4.174.563.314.26.302.393.692.366 1.088v2.276H8.53l-.109-.711h-.065c-.064.163-.155.31-.272.439a1.122 1.122 0 0 1-.374.264 1.023 1.023 0 0 1-.453.083 1.334 1.334 0 0 1-.866-.264.965.965 0 0 1-.329-.801.993.993 0 0 1 .076-.431 1.02 1.02 0 0 1 .242-.363 1.478 1.478 0 0 1 1.043-.303h.952v-.181a.696.696 0 0 0-.136-.454.553.553 0 0 0-.438-.154.695.695 0 0 0-.378.086.48.48 0 0 0-.193.254l-.99-.144a1.26 1.26 0 0 1 .257-.563c.14-.174.321-.302.533-.378.261-.091.54-.136.82-.129.053-.003.106-.007.163-.007Zm4.384.007c.174 0 .347.038.506.114.182.083.34.211.458.374.257.423.377.911.351 1.406a2.53 2.53 0 0 1-.355 1.448 1.148 1.148 0 0 1-1.009.517c-.204 0-.401-.045-.582-.136a1.052 1.052 0 0 1-.48-.457 1.298 1.298 0 0 1-.114-.234h-.045l.004 1.784h-1.059v-4.713h.904l.117.805h.057c.068-.208.177-.401.328-.56a1.129 1.129 0 0 1 .843-.344h.076v-.004Zm7.559.084h.903l.113.805h.053a1.37 1.37 0 0 1 .235-.484.813.813 0 0 1 .313-.242.82.82 0 0 1 .39-.076h.234v1.051h-.401a.662.662 0 0 0-.313.008.623.623 0 0 0-.272.155.663.663 0 0 0-.174.26.683.683 0 0 0-.027.314v1.875h-1.054v-3.666Zm-17.515.003h3.262v.896L3.73 13.104l.034.113h1.973l.042.9H2.4v-.9l1.931-1.754-.045-.117H2.441v-.896Zm11.815 0h1.055v3.659h-1.055V10.45Zm3.443.684.019.016a.69.69 0 0 0-.351.045.756.756 0 0 0-.287.204c-.11.155-.174.336-.189.522h1.545c-.034-.526-.257-.787-.74-.787h.003Zm-5.718.163c-.026 0-.057 0-.083.004a.78.78 0 0 0-.31.053.746.746 0 0 0-.257.189 1.016 1.016 0 0 0-.204.695v.064c-.015.257.057.507.204.711a.634.634 0 0 0 .253.196.638.638 0 0 0 .314.061.644.644 0 0 0 .578-.265c.14-.223.204-.48.189-.74a1.216 1.216 0 0 0-.181-.711.677.677 0 0 0-.503-.257Zm-4.509 1.266a.464.464 0 0 0-.268.102.373.373 0 0 0-.114.276c0 .053.008.106.027.155a.375.375 0 0 0 .087.132.576.576 0 0 0 .397.11v.004a.863.863 0 0 0 .563-.182.573.573 0 0 0 .211-.457v-.14h-.903Z"/></svg>Zapier</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#6D00CC"><path fill="currentColor" d="M13.38 3.498c-.27 0-.511.19-.566.465L9.85 18.986a.578.578 0 0 0 .453.678l4.095.826a.58.58 0 0 0 .682-.455l2.963-15.021a.578.578 0 0 0-.453-.678l-4.096-.826a.589.589 0 0 0-.113-.012zm-5.876.098a.576.576 0 0 0-.516.318L.062 17.697a.575.575 0 0 0 .256.774l3.733 1.877a.578.578 0 0 0 .775-.258l6.926-13.781a.577.577 0 0 0-.256-.776L7.762 3.658a.571.571 0 0 0-.258-.062zm11.74.115a.576.576 0 0 0-.576.576v15.426c0 .318.258.578.576.578h4.178a.58.58 0 0 0 .578-.578V4.287a.578.578 0 0 0-.578-.576Z"/></svg>Make</span><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span><span class="tool"><span class="mono-logo" aria-hidden="true">{ }</span>Webhooks &amp; APIs</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF91AC"><path fill="currentColor" d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg>n8n</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">AI</span>OpenAI</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#8E75B2"><path fill="currentColor" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>Google Gemini</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">Gq</span>Groq</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#1FB8CD"><path fill="currentColor" d="M22.3977 7.0896h-2.3106V.0676l-7.5094 6.3542V.1577h-1.1554v6.1966L4.4904 0v7.0896H1.6023v10.3976h2.8882V24l6.932-6.3591v6.2005h1.1554v-6.0469l6.9318 6.1807v-6.4879h2.8882V7.0896zm-3.4657-4.531v4.531h-5.355l5.355-4.531zm-13.2862.0676 4.8691 4.4634H5.6458V2.6262zM2.7576 16.332V8.245h7.8476l-6.1149 6.1147v1.9723H2.7576zm2.8882 5.0404v-3.8852h.0001v-2.6488l5.7763-5.7764v7.0111l-5.7764 5.2993zm12.7086.0248-5.7766-5.1509V9.0618l5.7766 5.7766v6.5588zm2.8882-5.0652h-1.733v-1.9723L13.3948 8.245h7.8478v8.087z"/></svg>Perplexity</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">Re</span>Retell AI</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">Li</span>LlamaIndex</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">Ap</span>Apollo.io</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#34A853"><path fill="currentColor" d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg>Google Sheets</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#EA4335"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>Gmail</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#4285F4"><path fill="currentColor" d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"/></svg>Google Drive</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#26A5E4"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#25D366"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF7A59"><path fill="currentColor" d="M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z"/></svg>HubSpot</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#3448C5"><path fill="currentColor" d="M24 14.8598c0 2.1729-1.3757 3.974-3.5903 4.6996l-.0995.0318V17.989c1.3777-.5805 2.1869-1.7275 2.1869-3.1291-.0072-2-1.6087-3.6288-3.6082-3.6699h-.5964l-.1432-.5686c-.7025-2.8996-3.2886-4.9489-6.2721-4.97a6.3915 6.3915 0 0 0-5.811 3.664l-.1828.3757-.4175.0437a4.4311 4.4311 0 0 0-3.3052 2.088c-1.2803 2.0856-.6274 4.8143 1.4583 6.0947v1.6897h-.01l-.149-.0675a5.9402 5.9402 0 0 1-3.3658-4.3494c-.5787-3.2291 1.57-6.3161 4.7991-6.8948a7.8766 7.8766 0 0 1 6.9839-4.149c3.4724.025 6.535 2.28 7.5901 5.5883 2.5789.3366 4.5138 2.5245 4.5327 5.1251zm-15.3176-1.322h.5647a.0656.0656 0 0 0 .0457-.1113L7.084 11.2158l-.0007-.0007a.0656.0656 0 0 0-.0927.0007L4.78 13.4265a.0656.0656 0 0 0 .0477.1113h.5566a.0656.0656 0 0 1 .0657.0656v5.0574c0 .6588.534 1.1928 1.1928 1.1928H9.247a.0656.0656 0 0 0 .0457-.1113l-.33-.33a1.1928 1.1928 0 0 1-.348-.839v-4.97a.0676.0676 0 0 1 .0676-.0655zm9.769 2.5466h.5667a.0655.0655 0 0 0 .0457-.1133l-2.2107-2.2087-.0015-.0015a.0636.0636 0 0 0-.0899.0015L14.551 15.971a.0657.0657 0 0 0 .0457.1133h.5567a.0656.0656 0 0 1 .0656.0656v2.5108c0 .6588.534 1.1928 1.1928 1.1928h2.6063a.0655.0655 0 0 0 .0457-.1113l-.33-.33a1.1928 1.1928 0 0 1-.348-.839V16.15a.0656.0656 0 0 1 .0657-.0656zm-4.8844-1.2743h.5646a.0656.0656 0 0 0 .0477-.1114l-2.2107-2.2027-.0006-.0006a.0656.0656 0 0 0-.0928.0006l-2.2087 2.2068a.0656.0656 0 0 0 .0457.1113h.5626a.0676.0676 0 0 1 .0657.0676v3.7791c0 .6588.534 1.1928 1.1928 1.1928h2.5983a.0656.0656 0 0 0 .0477-.1113l-.332-.33a1.193 1.193 0 0 1-.346-.839v-3.6956c0-.0366.0291-.0665.0657-.0676z"/></svg>Cloudinary</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1.371 5.476L11.943 0l10.686 5.476-10.686 5.495zm3.36 4.81l7.212 3.547 7.288-3.547 3.398 1.655-10.686 5.202L1.371 11.94zm0 6.171l7.212 3.911 7.288-3.91 3.398 1.815L11.943 24 1.371 18.273z"/></svg>Buffer</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">in</span>LinkedIn API</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#3776AB"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg>Python</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#4169E1"><path fill="currentColor" d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></svg>PostgreSQL</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">BI</span>Power BI</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF4F00"><path fill="currentColor" d="M4.157 0A4.151 4.151 0 0 0 0 4.161v15.678A4.151 4.151 0 0 0 4.157 24h15.682A4.152 4.152 0 0 0 24 19.839V4.161A4.152 4.152 0 0 0 19.839 0H4.157Zm10.61 8.761h.03a.577.577 0 0 1 .23.038.585.585 0 0 1 .201.124.63.63 0 0 1 .162.431.612.612 0 0 1-.162.435.58.58 0 0 1-.201.128.58.58 0 0 1-.23.042.529.529 0 0 1-.235-.042.585.585 0 0 1-.332-.328.559.559 0 0 1-.038-.235.613.613 0 0 1 .17-.431.59.59 0 0 1 .405-.162Zm2.853 1.572c.03.004.061.004.095.004.325-.011.646.064.937.219.238.144.431.355.552.609.128.279.189.582.185.888v.193a2 2 0 0 1 0 .219h-2.498c.003.227.075.45.204.642a.78.78 0 0 0 .646.265.714.714 0 0 0 .484-.136.642.642 0 0 0 .23-.318l.915.257a1.398 1.398 0 0 1-.28.537c-.14.159-.321.284-.521.355a2.234 2.234 0 0 1-.836.136 1.923 1.923 0 0 1-1.001-.245 1.618 1.618 0 0 1-.665-.703 2.221 2.221 0 0 1-.227-1.036 1.95 1.95 0 0 1 .48-1.398 1.9 1.9 0 0 1 1.3-.488Zm-9.607.023c.162.004.325.026.48.079.207.065.4.174.563.314.26.302.393.692.366 1.088v2.276H8.53l-.109-.711h-.065c-.064.163-.155.31-.272.439a1.122 1.122 0 0 1-.374.264 1.023 1.023 0 0 1-.453.083 1.334 1.334 0 0 1-.866-.264.965.965 0 0 1-.329-.801.993.993 0 0 1 .076-.431 1.02 1.02 0 0 1 .242-.363 1.478 1.478 0 0 1 1.043-.303h.952v-.181a.696.696 0 0 0-.136-.454.553.553 0 0 0-.438-.154.695.695 0 0 0-.378.086.48.48 0 0 0-.193.254l-.99-.144a1.26 1.26 0 0 1 .257-.563c.14-.174.321-.302.533-.378.261-.091.54-.136.82-.129.053-.003.106-.007.163-.007Zm4.384.007c.174 0 .347.038.506.114.182.083.34.211.458.374.257.423.377.911.351 1.406a2.53 2.53 0 0 1-.355 1.448 1.148 1.148 0 0 1-1.009.517c-.204 0-.401-.045-.582-.136a1.052 1.052 0 0 1-.48-.457 1.298 1.298 0 0 1-.114-.234h-.045l.004 1.784h-1.059v-4.713h.904l.117.805h.057c.068-.208.177-.401.328-.56a1.129 1.129 0 0 1 .843-.344h.076v-.004Zm7.559.084h.903l.113.805h.053a1.37 1.37 0 0 1 .235-.484.813.813 0 0 1 .313-.242.82.82 0 0 1 .39-.076h.234v1.051h-.401a.662.662 0 0 0-.313.008.623.623 0 0 0-.272.155.663.663 0 0 0-.174.26.683.683 0 0 0-.027.314v1.875h-1.054v-3.666Zm-17.515.003h3.262v.896L3.73 13.104l.034.113h1.973l.042.9H2.4v-.9l1.931-1.754-.045-.117H2.441v-.896Zm11.815 0h1.055v3.659h-1.055V10.45Zm3.443.684.019.016a.69.69 0 0 0-.351.045.756.756 0 0 0-.287.204c-.11.155-.174.336-.189.522h1.545c-.034-.526-.257-.787-.74-.787h.003Zm-5.718.163c-.026 0-.057 0-.083.004a.78.78 0 0 0-.31.053.746.746 0 0 0-.257.189 1.016 1.016 0 0 0-.204.695v.064c-.015.257.057.507.204.711a.634.634 0 0 0 .253.196.638.638 0 0 0 .314.061.644.644 0 0 0 .578-.265c.14-.223.204-.48.189-.74a1.216 1.216 0 0 0-.181-.711.677.677 0 0 0-.503-.257Zm-4.509 1.266a.464.464 0 0 0-.268.102.373.373 0 0 0-.114.276c0 .053.008.106.027.155a.375.375 0 0 0 .087.132.576.576 0 0 0 .397.11v.004a.863.863 0 0 0 .563-.182.573.573 0 0 0 .211-.457v-.14h-.903Z"/></svg>Zapier</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#6D00CC"><path fill="currentColor" d="M13.38 3.498c-.27 0-.511.19-.566.465L9.85 18.986a.578.578 0 0 0 .453.678l4.095.826a.58.58 0 0 0 .682-.455l2.963-15.021a.578.578 0 0 0-.453-.678l-4.096-.826a.589.589 0 0 0-.113-.012zm-5.876.098a.576.576 0 0 0-.516.318L.062 17.697a.575.575 0 0 0 .256.774l3.733 1.877a.578.578 0 0 0 .775-.258l6.926-13.781a.577.577 0 0 0-.256-.776L7.762 3.658a.571.571 0 0 0-.258-.062zm11.74.115a.576.576 0 0 0-.576.576v15.426c0 .318.258.578.576.578h4.178a.58.58 0 0 0 .578-.578V4.287a.578.578 0 0 0-.578-.576Z"/></svg>Make</span><span class="tool" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span><span class="tool" aria-hidden="true"><span class="mono-logo" aria-hidden="true">{ }</span>Webhooks &amp; APIs</span></div>
   </section>
 
   <!-- RESULTS -->
   <section class="section results">
     <div class="wrap stats">
-      <div class="stat reveal"><div class="stat-num"><span data-count="30">0</span><small>s</small></div><p>per invoice, down from 15 minutes</p></div>
-      <div class="stat reveal"><div class="stat-num"><span data-count="60">0</span><small>%</small></div><p>less manual work for a client after one n8n build</p></div>
-      <div class="stat reveal"><div class="stat-num"><span data-count="10">0</span></div><p>fresh, verified leads every 5 hours, on autopilot</p></div>
-      <div class="stat reveal"><div class="stat-num"><span data-count="4">0</span><small>+ hrs</small></div><p>saved in the first week of one workflow</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="30">0</span><small>s</small></div><p data-i18n="stat.1">per invoice, down from 15 minutes</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="60">0</span><small>%</small></div><p data-i18n="stat.2">less manual work for a client after one n8n build</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="10">0</span></div><p data-i18n="stat.3">fresh, verified leads every 5 hours, on autopilot</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="200">0</span><small>+</small></div><p data-i18n="stat.4">on-brand AI designs for 4 brands</p></div>
     </div>
   </section>
 
@@ -168,17 +163,17 @@
   <section class="section" id="services">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">Services</p>
-        <h2>What I build for your business</h2>
-        <p class="muted">If your team repeats it every week, it can probably run on its own.</p>
+        <p class="kicker" data-i18n="svc.k">Services</p>
+        <h2 data-i18n="svc.h">What I build for your business</h2>
+        <p class="muted" data-i18n="svc.p">If your team repeats it every week, it can probably run on its own.</p>
       </div>
       <div class="grid-3">
-        <article class="card service reveal"><div class="ic">◆</div><h3><a href="/ai-agent-development/">AI Agents <span aria-hidden="true">→</span></a></h3><p>Agents that read, decide and act: qualify leads, answer customers, update your CRM and hand off to a human when it matters.</p></article>
-        <article class="card service reveal"><div class="ic">⚡</div><h3><a href="/n8n-automation-services/">n8n Workflow Automation <span aria-hidden="true">→</span></a></h3><p>Connect your CRM, email, Sheets, databases and APIs so data moves on its own, with error handling and clean logs.</p></article>
-        <article class="card service reveal"><div class="ic">☎</div><h3><a href="/voice-ai-agents/">Voice AI Agents <span aria-hidden="true">→</span></a></h3><p>AI that calls new leads within minutes, asks qualifying questions, handles objections and books meetings.</p></article>
-        <article class="card service reveal"><div class="ic">◎</div><h3><a href="/lead-generation-automation/">Lead Generation Systems <span aria-hidden="true">→</span></a></h3><p>Find, enrich and verify leads, then send personalized outreach and log every touch in your CRM.</p></article>
-        <article class="card service reveal"><div class="ic">▤</div><h3>Document &amp; Invoice AI</h3><p>Pull invoice numbers, dates, vendors and totals out of PDFs into Sheets or your ERP. No more typing.</p></article>
-        <article class="card service reveal"><div class="ic">✦</div><h3>Content Automation</h3><p>AI-drafted posts, graphics and research pages on a schedule, with a human approval step before anything goes live.</p></article>
+        <article class="card service reveal"><div class="ic">◆</div><h3><a href="/ai-agent-development/"><span data-i18n="svc.1h">AI Agents</span> <span class="arr" aria-hidden="true">→</span></a></h3><p data-i18n="svc.1p">Agents that read, decide and act: qualify leads, answer customers, update your CRM and hand off to a human when it matters.</p></article>
+        <article class="card service reveal"><div class="ic">⚡</div><h3><a href="/n8n-automation-services/"><span data-i18n="svc.2h">n8n Workflow Automation</span> <span class="arr" aria-hidden="true">→</span></a></h3><p data-i18n="svc.2p">Connect your CRM, email, Sheets, databases and APIs so data moves on its own, with error handling and clean logs.</p></article>
+        <article class="card service reveal"><div class="ic">☎</div><h3><a href="/voice-ai-agents/"><span data-i18n="svc.3h">Voice AI Agents</span> <span class="arr" aria-hidden="true">→</span></a></h3><p data-i18n="svc.3p">AI that calls new leads within minutes, asks qualifying questions, handles objections and books meetings.</p></article>
+        <article class="card service reveal"><div class="ic">◎</div><h3><a href="/lead-generation-automation/"><span data-i18n="svc.4h">Lead Generation Systems</span> <span class="arr" aria-hidden="true">→</span></a></h3><p data-i18n="svc.4p">Find, enrich and verify leads, then send personalized outreach and log every touch in your CRM.</p></article>
+        <article class="card service reveal"><div class="ic">▤</div><h3 data-i18n="svc.5h">Document &amp; Invoice AI</h3><p data-i18n="svc.5p">Pull invoice numbers, dates, vendors and totals out of PDFs into Sheets or your ERP. No more typing.</p></article>
+        <article class="card service reveal"><div class="ic">✦</div><h3><a href="/ai-graphic-designer/"><span data-i18n="svc.6h">Content &amp; Design Automation</span> <span class="arr" aria-hidden="true">→</span></a></h3><p data-i18n="svc.6p">AI-drafted posts and on-brand graphics on a schedule, with a human approval step before anything goes live.</p></article>
       </div>
     </div>
   </section>
@@ -187,9 +182,9 @@
   <section class="section featured" id="work">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">Featured project</p>
-        <h2>LinkedIn Growth Agent</h2>
-        <p class="muted">A full content and outreach assistant that runs 24/7 in n8n and talks to you on Telegram.</p>
+        <p class="kicker" data-i18n="ft.k">Featured project</p>
+        <h2 data-i18n="ft.h">LinkedIn Growth Agent</h2>
+        <p class="muted" data-i18n="ft.p">A full content and outreach assistant that runs 24/7 in n8n and talks to you on Telegram.</p>
       </div>
       <div class="feature-grid">
         <div class="video-frame reveal">
@@ -199,16 +194,16 @@
         </div>
         <div class="feature-copy reveal">
           <ul class="checks">
-            <li><b>Plans the week</b> from real GitHub projects and current industry news.</li>
-            <li><b>Drafts posts</b> with Gemini and an 8-skill writing system, then strips the AI tone.</li>
-            <li><b>One-tap Approve</b> in Telegram publishes through LinkedIn's official API.</li>
-            <li><b>Finds prospects</b> and posts to comment on, with a ready note for each.</li>
-            <li><b>Nothing posts</b> without a human tap. No scraping, no auto-DMs.</li>
+            <li data-i18n-html="ft.1"><b>Plans the week</b> from real GitHub projects and current industry news.</li>
+            <li data-i18n-html="ft.2"><b>Drafts posts</b> with Gemini and an 8-skill writing system, then strips the AI tone.</li>
+            <li data-i18n-html="ft.3"><b>One-tap Approve</b> in Telegram publishes through LinkedIn's official API.</li>
+            <li data-i18n-html="ft.4"><b>Finds prospects</b> and posts to comment on, with a ready note for each.</li>
+            <li data-i18n-html="ft.5"><b>Nothing posts</b> without a human tap. No scraping, no auto-DMs.</li>
           </ul>
           <div class="tags"><span>n8n</span><span>Gemini</span><span>Telegram Bot</span><span>LinkedIn API</span><span>Serper</span></div>
           <div class="row-btns">
-            <a class="btn btn-primary" href="https://github.com/Shubeetheanalyst/shubee-linkedin-agent" target="_blank" rel="noopener">Free on GitHub</a>
-            <a class="btn btn-ghost" href="#contact">Get one for your brand</a>
+            <a class="btn btn-primary" href="https://github.com/Shubeetheanalyst/shubee-linkedin-agent" target="_blank" rel="noopener" data-i18n="ft.b1">Free on GitHub</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="ft.b2">Get one for your brand</a>
           </div>
         </div>
       </div>
@@ -219,82 +214,93 @@
   <section class="section" id="projects">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">Case studies</p>
-        <h2>Automations I've shipped</h2>
-        <p class="muted">Real workflows, open source where possible.</p>
+        <p class="kicker" data-i18n="pr.k">Case studies</p>
+        <h2 data-i18n="pr.h">Automations I've shipped</h2>
+        <p class="muted" data-i18n="pr.p">Real workflows, open source where possible.</p>
       </div>
       <div class="filters reveal" role="tablist" aria-label="Filter projects">
-        <button class="chip active" data-filter="all">All</button>
-        <button class="chip" data-filter="sales">Sales &amp; leads</button>
-        <button class="chip" data-filter="ops">Operations</button>
-        <button class="chip" data-filter="content">Content</button>
+        <button class="chip active" data-filter="all" data-i18n="pr.f0">All</button>
+        <button class="chip" data-filter="sales" data-i18n="pr.f1">Sales &amp; leads</button>
+        <button class="chip" data-filter="ops" data-i18n="pr.f2">Operations</button>
+        <button class="chip" data-filter="content" data-i18n="pr.f3">Content</button>
       </div>
       <div class="grid-projects">
         <article class="card project reveal" data-cat="content">
           <div class="shot"><img src="assets/gd/collage.webp" alt="Social media designs generated by the AI graphic designer for four brands" loading="lazy" width="1200" height="600"></div>
           <div class="p-body">
-            <div class="tags"><span>Gemini Image</span><span>Telegram approval</span><span>Buffer</span><span>4 brands</span></div>
-            <h3>AI Graphic Designer for Social Media</h3>
-            <p>Topic from Google Sheets → story and caption → on-brand design with the real logo → Telegram approval → live on Facebook, Instagram and LinkedIn. <b>200+ designs</b> across 4 brands.</p>
-            <a class="link" href="/ai-graphic-designer/">Read the case study & watch videos →</a>
+            <div class="tags"><span>Gemini Image</span><span>Telegram</span><span>Buffer</span><span>4 brands</span></div>
+            <h3 data-i18n="p1.h">AI Graphic Designer for Social Media</h3>
+            <p data-i18n-html="p1.p">Topic from Google Sheets → story and caption → on-brand design with the real logo → Telegram approval → live on Facebook, Instagram and LinkedIn. <b>200+ designs</b> across 4 brands.</p>
+            <a class="link" href="/ai-graphic-designer/"><span data-i18n="p1.l">Read the case study &amp; watch videos</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
         <article class="card project reveal" data-cat="sales">
           <div class="shot"><img src="assets/img/alia-1.webp" alt="n8n workflow for the AI Sales Call Agent with Retell AI" loading="lazy" width="1400" height="359"></div>
           <div class="p-body">
             <div class="tags"><span>Voice AI</span><span>Retell AI</span><span>n8n</span></div>
-            <h3>AI Sales Call Agent</h3>
-            <p>A lead fills a form, and within minutes an AI voice agent calls, qualifies, handles objections and books the meeting. Summary and sentiment are logged automatically.</p>
-            <a class="link" href="https://github.com/Shubeetheanalyst/Sales-Call-Agent" target="_blank" rel="noopener">View on GitHub →</a>
+            <h3 data-i18n="p2.h">AI Sales Call Agent</h3>
+            <p data-i18n="p2.p">A lead fills a form, and within minutes an AI voice agent calls, qualifies, handles objections and books the meeting. Summary and sentiment are logged automatically.</p>
+            <a class="link" href="https://github.com/Shubeetheanalyst/Sales-Call-Agent" target="_blank" rel="noopener"><span data-i18n="gh">View on GitHub</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
         <article class="card project reveal" data-cat="ops">
           <div class="shot"><img src="assets/img/invoice-1.webp" alt="n8n invoice processing workflow with LlamaIndex and Groq" loading="lazy" width="1400" height="280"></div>
           <div class="p-body">
             <div class="tags"><span>Document AI</span><span>LlamaIndex</span><span>Groq</span></div>
-            <h3>Invoice Processing Pipeline</h3>
-            <p>PDF invoices dropped in Google Drive are parsed, key fields extracted into Sheets, and files archived. <b>15 minutes → under 30 seconds</b> per invoice.</p>
-            <a class="link" href="https://github.com/Shubeetheanalyst/Invoice-Processing-Workflow" target="_blank" rel="noopener">View on GitHub →</a>
+            <h3 data-i18n="p3.h">Invoice Processing Pipeline</h3>
+            <p data-i18n-html="p3.p">PDF invoices dropped in Google Drive are parsed, key fields extracted into Sheets, and files archived. <b>15 minutes → under 30 seconds</b> per invoice.</p>
+            <a class="link" href="https://github.com/Shubeetheanalyst/Invoice-Processing-Workflow" target="_blank" rel="noopener"><span data-i18n="gh">View on GitHub</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
         <article class="card project reveal" data-cat="sales">
           <div class="shot"><img src="assets/img/leadgen-1.webp" alt="n8n automated lead outreach workflow with Apollo and Groq" loading="lazy" width="1400" height="402"></div>
           <div class="p-body">
             <div class="tags"><span>Lead Gen</span><span>Apollo.io</span><span>Gmail</span></div>
-            <h3>Automated Lead Outreach</h3>
-            <p>Every 5 hours: 10 new leads from Apollo, de-duplicated against a Sheets CRM, emails verified, and a personalized cold email written and sent. Runs on free tiers.</p>
-            <a class="link" href="https://github.com/Shubeetheanalyst/n8n-automated-lead-outreach-system" target="_blank" rel="noopener">View on GitHub →</a>
+            <h3 data-i18n="p4.h">Automated Lead Outreach</h3>
+            <p data-i18n="p4.p">Every 5 hours: 10 new leads from Apollo, de-duplicated against a Sheets CRM, emails verified, and a personalized cold email written and sent. Runs on free tiers.</p>
+            <a class="link" href="https://github.com/Shubeetheanalyst/n8n-automated-lead-outreach-system" target="_blank" rel="noopener"><span data-i18n="gh">View on GitHub</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
         <article class="card project reveal" data-cat="sales">
           <div class="shot"><img src="assets/img/fb_lead_gen.webp" alt="n8n Facebook lead finder workflow" loading="lazy" width="1400" height="578"></div>
           <div class="p-body">
             <div class="tags"><span>Lead Gen</span><span>AI scoring</span><span>Human-in-the-loop</span></div>
-            <h3>Facebook Lead Finder</h3>
-            <p>Scans for high-intent posts twice a day, scores each lead 1–10 with AI, and drafts a reply for the best ones. A human reviews before anything is sent.</p>
-            <a class="link" href="https://github.com/Shubeetheanalyst/facebook-lead-gen-automation-n8n" target="_blank" rel="noopener">View on GitHub →</a>
+            <h3 data-i18n="p5.h">Facebook Lead Finder</h3>
+            <p data-i18n="p5.p">Scans for high-intent posts twice a day, scores each lead 1–10 with AI, and drafts a reply for the best ones. A human reviews before anything is sent.</p>
+            <a class="link" href="https://github.com/Shubeetheanalyst/facebook-lead-gen-automation-n8n" target="_blank" rel="noopener"><span data-i18n="gh">View on GitHub</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
-        
         <article class="card project reveal" data-cat="content">
           <div class="shot"><img src="assets/img/youtube-1.webp" alt="n8n YouTube Shorts automation workflow" loading="lazy" width="1400" height="532"></div>
           <div class="p-body">
             <div class="tags"><span>YouTube API</span><span>AI video</span><span>n8n</span></div>
-            <h3>YouTube Shorts Automation</h3>
-            <p>A hands-free Shorts pipeline: topic research, script, assets and upload, on a schedule.</p>
-            <a class="link" href="https://github.com/Shubeetheanalyst" target="_blank" rel="noopener">More on GitHub →</a>
+            <h3 data-i18n="p6.h">YouTube Shorts Automation</h3>
+            <p data-i18n="p6.p">A hands-free Shorts pipeline: topic research, script, assets and upload, on a schedule.</p>
+            <a class="link" href="https://github.com/Shubeetheanalyst" target="_blank" rel="noopener"><span data-i18n="gh2">More on GitHub</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
         <article class="card project reveal" data-cat="content">
           <div class="shot shot-gradient"><span class="mono">Perplexity → GPT-4o-mini → HTML</span></div>
           <div class="p-body">
             <div class="tags"><span>Perplexity</span><span>OpenAI</span><span>Webhook</span></div>
-            <h3>Research-to-Web-Page Generator</h3>
-            <p>Send a topic, get a researched, structured and formatted HTML article back, delivered by Telegram or webhook.</p>
-            <a class="link" href="https://github.com/Shubeetheanalyst/perplexity-research-to-html" target="_blank" rel="noopener">View on GitHub →</a>
+            <h3 data-i18n="p7.h">Research-to-Web-Page Generator</h3>
+            <p data-i18n="p7.p">Send a topic, get a researched, structured and formatted HTML article back, delivered by Telegram or webhook.</p>
+            <a class="link" href="https://github.com/Shubeetheanalyst/perplexity-research-to-html" target="_blank" rel="noopener"><span data-i18n="gh">View on GitHub</span> <span class="arr" aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="section stack" id="stack">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker" data-i18n="st.k">Tech stack</p>
+        <h2 data-i18n="st.h">Tools I build with every day</h2>
+        <p class="muted" data-i18n="st.p">I pick the tool that fits your stack and budget, not the other way round.</p>
+      </div>
+      <div class="stack-grid"><article class="card stack-group reveal"><h3 data-i18n="st.g1">AI models &amp; voice</h3><ul><li><span class="tool"><span class="mono-logo" aria-hidden="true">AI</span>OpenAI</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#8E75B2"><path fill="currentColor" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>Google Gemini</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">Gq</span>Groq</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#1FB8CD"><path fill="currentColor" d="M22.3977 7.0896h-2.3106V.0676l-7.5094 6.3542V.1577h-1.1554v6.1966L4.4904 0v7.0896H1.6023v10.3976h2.8882V24l6.932-6.3591v6.2005h1.1554v-6.0469l6.9318 6.1807v-6.4879h2.8882V7.0896zm-3.4657-4.531v4.531h-5.355l5.355-4.531zm-13.2862.0676 4.8691 4.4634H5.6458V2.6262zM2.7576 16.332V8.245h7.8476l-6.1149 6.1147v1.9723H2.7576zm2.8882 5.0404v-3.8852h.0001v-2.6488l5.7763-5.7764v7.0111l-5.7764 5.2993zm12.7086.0248-5.7766-5.1509V9.0618l5.7766 5.7766v6.5588zm2.8882-5.0652h-1.733v-1.9723L13.3948 8.245h7.8478v8.087z"/></svg>Perplexity</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">Re</span>Retell AI</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">Li</span>LlamaIndex</span></li></ul></article><article class="card stack-group reveal"><h3 data-i18n="st.g2">Automation &amp; integration</h3><ul><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF91AC"><path fill="currentColor" d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg>n8n</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF4F00"><path fill="currentColor" d="M4.157 0A4.151 4.151 0 0 0 0 4.161v15.678A4.151 4.151 0 0 0 4.157 24h15.682A4.152 4.152 0 0 0 24 19.839V4.161A4.152 4.152 0 0 0 19.839 0H4.157Zm10.61 8.761h.03a.577.577 0 0 1 .23.038.585.585 0 0 1 .201.124.63.63 0 0 1 .162.431.612.612 0 0 1-.162.435.58.58 0 0 1-.201.128.58.58 0 0 1-.23.042.529.529 0 0 1-.235-.042.585.585 0 0 1-.332-.328.559.559 0 0 1-.038-.235.613.613 0 0 1 .17-.431.59.59 0 0 1 .405-.162Zm2.853 1.572c.03.004.061.004.095.004.325-.011.646.064.937.219.238.144.431.355.552.609.128.279.189.582.185.888v.193a2 2 0 0 1 0 .219h-2.498c.003.227.075.45.204.642a.78.78 0 0 0 .646.265.714.714 0 0 0 .484-.136.642.642 0 0 0 .23-.318l.915.257a1.398 1.398 0 0 1-.28.537c-.14.159-.321.284-.521.355a2.234 2.234 0 0 1-.836.136 1.923 1.923 0 0 1-1.001-.245 1.618 1.618 0 0 1-.665-.703 2.221 2.221 0 0 1-.227-1.036 1.95 1.95 0 0 1 .48-1.398 1.9 1.9 0 0 1 1.3-.488Zm-9.607.023c.162.004.325.026.48.079.207.065.4.174.563.314.26.302.393.692.366 1.088v2.276H8.53l-.109-.711h-.065c-.064.163-.155.31-.272.439a1.122 1.122 0 0 1-.374.264 1.023 1.023 0 0 1-.453.083 1.334 1.334 0 0 1-.866-.264.965.965 0 0 1-.329-.801.993.993 0 0 1 .076-.431 1.02 1.02 0 0 1 .242-.363 1.478 1.478 0 0 1 1.043-.303h.952v-.181a.696.696 0 0 0-.136-.454.553.553 0 0 0-.438-.154.695.695 0 0 0-.378.086.48.48 0 0 0-.193.254l-.99-.144a1.26 1.26 0 0 1 .257-.563c.14-.174.321-.302.533-.378.261-.091.54-.136.82-.129.053-.003.106-.007.163-.007Zm4.384.007c.174 0 .347.038.506.114.182.083.34.211.458.374.257.423.377.911.351 1.406a2.53 2.53 0 0 1-.355 1.448 1.148 1.148 0 0 1-1.009.517c-.204 0-.401-.045-.582-.136a1.052 1.052 0 0 1-.48-.457 1.298 1.298 0 0 1-.114-.234h-.045l.004 1.784h-1.059v-4.713h.904l.117.805h.057c.068-.208.177-.401.328-.56a1.129 1.129 0 0 1 .843-.344h.076v-.004Zm7.559.084h.903l.113.805h.053a1.37 1.37 0 0 1 .235-.484.813.813 0 0 1 .313-.242.82.82 0 0 1 .39-.076h.234v1.051h-.401a.662.662 0 0 0-.313.008.623.623 0 0 0-.272.155.663.663 0 0 0-.174.26.683.683 0 0 0-.027.314v1.875h-1.054v-3.666Zm-17.515.003h3.262v.896L3.73 13.104l.034.113h1.973l.042.9H2.4v-.9l1.931-1.754-.045-.117H2.441v-.896Zm11.815 0h1.055v3.659h-1.055V10.45Zm3.443.684.019.016a.69.69 0 0 0-.351.045.756.756 0 0 0-.287.204c-.11.155-.174.336-.189.522h1.545c-.034-.526-.257-.787-.74-.787h.003Zm-5.718.163c-.026 0-.057 0-.083.004a.78.78 0 0 0-.31.053.746.746 0 0 0-.257.189 1.016 1.016 0 0 0-.204.695v.064c-.015.257.057.507.204.711a.634.634 0 0 0 .253.196.638.638 0 0 0 .314.061.644.644 0 0 0 .578-.265c.14-.223.204-.48.189-.74a1.216 1.216 0 0 0-.181-.711.677.677 0 0 0-.503-.257Zm-4.509 1.266a.464.464 0 0 0-.268.102.373.373 0 0 0-.114.276c0 .053.008.106.027.155a.375.375 0 0 0 .087.132.576.576 0 0 0 .397.11v.004a.863.863 0 0 0 .563-.182.573.573 0 0 0 .211-.457v-.14h-.903Z"/></svg>Zapier</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#6D00CC"><path fill="currentColor" d="M13.38 3.498c-.27 0-.511.19-.566.465L9.85 18.986a.578.578 0 0 0 .453.678l4.095.826a.58.58 0 0 0 .682-.455l2.963-15.021a.578.578 0 0 0-.453-.678l-4.096-.826a.589.589 0 0 0-.113-.012zm-5.876.098a.576.576 0 0 0-.516.318L.062 17.697a.575.575 0 0 0 .256.774l3.733 1.877a.578.578 0 0 0 .775-.258l6.926-13.781a.577.577 0 0 0-.256-.776L7.762 3.658a.571.571 0 0 0-.258-.062zm11.74.115a.576.576 0 0 0-.576.576v15.426c0 .318.258.578.576.578h4.178a.58.58 0 0 0 .578-.578V4.287a.578.578 0 0 0-.578-.576Z"/></svg>Make</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">{ }</span>Webhooks &amp; APIs</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#3776AB"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg>Python</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span></li></ul></article><article class="card stack-group reveal"><h3 data-i18n="st.g3">Data &amp; CRM</h3><ul><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#34A853"><path fill="currentColor" d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg>Google Sheets</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#4285F4"><path fill="currentColor" d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"/></svg>Google Drive</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#FF7A59"><path fill="currentColor" d="M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z"/></svg>HubSpot</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">Ap</span>Apollo.io</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#4169E1"><path fill="currentColor" d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></svg>PostgreSQL</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">BI</span>Power BI</span></li></ul></article><article class="card stack-group reveal"><h3 data-i18n="st.g4">Channels &amp; content</h3><ul><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#26A5E4"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#25D366"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#EA4335"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>Gmail</span></li><li><span class="tool"><span class="mono-logo" aria-hidden="true">in</span>LinkedIn API</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true" style="--brand:#3448C5"><path fill="currentColor" d="M24 14.8598c0 2.1729-1.3757 3.974-3.5903 4.6996l-.0995.0318V17.989c1.3777-.5805 2.1869-1.7275 2.1869-3.1291-.0072-2-1.6087-3.6288-3.6082-3.6699h-.5964l-.1432-.5686c-.7025-2.8996-3.2886-4.9489-6.2721-4.97a6.3915 6.3915 0 0 0-5.811 3.664l-.1828.3757-.4175.0437a4.4311 4.4311 0 0 0-3.3052 2.088c-1.2803 2.0856-.6274 4.8143 1.4583 6.0947v1.6897h-.01l-.149-.0675a5.9402 5.9402 0 0 1-3.3658-4.3494c-.5787-3.2291 1.57-6.3161 4.7991-6.8948a7.8766 7.8766 0 0 1 6.9839-4.149c3.4724.025 6.535 2.28 7.5901 5.5883 2.5789.3366 4.5138 2.5245 4.5327 5.1251zm-15.3176-1.322h.5647a.0656.0656 0 0 0 .0457-.1113L7.084 11.2158l-.0007-.0007a.0656.0656 0 0 0-.0927.0007L4.78 13.4265a.0656.0656 0 0 0 .0477.1113h.5566a.0656.0656 0 0 1 .0657.0656v5.0574c0 .6588.534 1.1928 1.1928 1.1928H9.247a.0656.0656 0 0 0 .0457-.1113l-.33-.33a1.1928 1.1928 0 0 1-.348-.839v-4.97a.0676.0676 0 0 1 .0676-.0655zm9.769 2.5466h.5667a.0655.0655 0 0 0 .0457-.1133l-2.2107-2.2087-.0015-.0015a.0636.0636 0 0 0-.0899.0015L14.551 15.971a.0657.0657 0 0 0 .0457.1133h.5567a.0656.0656 0 0 1 .0656.0656v2.5108c0 .6588.534 1.1928 1.1928 1.1928h2.6063a.0655.0655 0 0 0 .0457-.1113l-.33-.33a1.1928 1.1928 0 0 1-.348-.839V16.15a.0656.0656 0 0 1 .0657-.0656zm-4.8844-1.2743h.5646a.0656.0656 0 0 0 .0477-.1114l-2.2107-2.2027-.0006-.0006a.0656.0656 0 0 0-.0928.0006l-2.2087 2.2068a.0656.0656 0 0 0 .0457.1113h.5626a.0676.0676 0 0 1 .0657.0676v3.7791c0 .6588.534 1.1928 1.1928 1.1928h2.5983a.0656.0656 0 0 0 .0477-.1113l-.332-.33a1.193 1.193 0 0 1-.346-.839v-3.6956c0-.0366.0291-.0665.0657-.0676z"/></svg>Cloudinary</span></li><li><span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1.371 5.476L11.943 0l10.686 5.476-10.686 5.495zm3.36 4.81l7.212 3.547 7.288-3.547 3.398 1.655-10.686 5.202L1.371 11.94zm0 6.171l7.212 3.911 7.288-3.91 3.398 1.815L11.943 24 1.371 18.273z"/></svg>Buffer</span></li></ul></article></div>
     </div>
   </section>
 
@@ -302,14 +308,14 @@
   <section class="section" id="process">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">How we work</p>
-        <h2>From busywork to running on its own</h2>
+        <p class="kicker" data-i18n="ps.k">How we work</p>
+        <h2 data-i18n="ps.h">From busywork to running on its own</h2>
       </div>
       <ol class="steps">
-        <li class="step reveal"><span class="n">01</span><h3>Free automation audit</h3><p>A 30-minute call. We find the process costing your team the most hours.</p></li>
-        <li class="step reveal"><span class="n">02</span><h3>Blueprint &amp; fixed quote</h3><p>You get the workflow map, the tools involved, the timeline and a fixed price.</p></li>
-        <li class="step reveal"><span class="n">03</span><h3>Build &amp; test</h3><p>I build it on your accounts, test it with real data, and add error alerts.</p></li>
-        <li class="step reveal"><span class="n">04</span><h3>Launch &amp; support</h3><p>Handover with a walkthrough video, plus support while it settles in.</p></li>
+        <li class="step reveal"><span class="n">01</span><h3 data-i18n="ps.1h">Free automation audit</h3><p data-i18n="ps.1p">A 30-minute call. We find the process costing your team the most hours.</p></li>
+        <li class="step reveal"><span class="n">02</span><h3 data-i18n="ps.2h">Blueprint &amp; fixed quote</h3><p data-i18n="ps.2p">You get the workflow map, the tools involved, the timeline and a fixed price.</p></li>
+        <li class="step reveal"><span class="n">03</span><h3 data-i18n="ps.3h">Build &amp; test</h3><p data-i18n="ps.3p">I build it on your accounts, test it with real data, and add error alerts.</p></li>
+        <li class="step reveal"><span class="n">04</span><h3 data-i18n="ps.4h">Launch &amp; support</h3><p data-i18n="ps.4p">Handover with a walkthrough video, plus support while it settles in.</p></li>
       </ol>
     </div>
   </section>
@@ -318,21 +324,48 @@
   <section class="section about" id="about">
     <div class="wrap about-grid">
       <div class="about-copy reveal">
-        <p class="kicker">About</p>
-        <h2>A data analyst who builds automations</h2>
-        <p>I'm Muhammad Sohaib, an AI automation developer based in Karachi and working with clients worldwide. Before automation, I spent 4+ years in data and analytics at companies including Careem and Kantar, so every workflow I build starts with clean data, validation and clear reporting.</p>
-        <p>Today I design AI agents and n8n workflows that remove repetitive work: lead generation, Voice AI calling, document processing, reporting and content. My rule is simple: if it doesn't save measurable time, it doesn't ship.</p>
+        <p class="kicker" data-i18n="ab.k">About</p>
+        <div class="about-id">
+          <img src="assets/img/sohaib-sm.webp?v=2" alt="" width="72" height="72" loading="lazy">
+          <div><h2 data-i18n="ab.h">A data analyst who builds automations</h2></div>
+        </div>
+        <p data-i18n="ab.p1">I'm Muhammad Sohaib, an AI automation developer based in Karachi and working with clients worldwide. Before automation, I spent 4+ years in data and analytics at companies including Careem and Kantar, so every workflow I build starts with clean data, validation and clear reporting.</p>
+        <p data-i18n="ab.p2">Today I design AI agents and n8n workflows that remove repetitive work: lead generation, Voice AI calling, document processing, reporting and content. My rule is simple: if it doesn't save measurable time, it doesn't ship.</p>
         <div class="row-btns">
-          <a class="btn btn-ghost" href="Muhammad_Sohaib_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a class="btn btn-ghost" href="Muhammad_Sohaib_CV.pdf" target="_blank" rel="noopener" data-i18n="ab.cv">Download CV</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/muhammadsohaib-ai/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://www.fiverr.com/shubetheanalyst" target="_blank" rel="noopener">Fiverr</a>
         </div>
       </div>
       <div class="timeline reveal">
-        <div class="t-item"><span class="t-date">Now</span><div><h4>AI Automation Developer</h4><p>AI agents, n8n workflows and Voice AI for clients · Freelance</p></div></div>
-        <div class="t-item"><span class="t-date">2025</span><div><h4>Data Analyst · Halan Microfinance Bank</h4><p>Automated SQL reporting and n8n data workflows</p></div></div>
-        <div class="t-item"><span class="t-date">2024</span><div><h4>AGM, Data Management · Kantar</h4><p>Data operations and BI for large-scale research</p></div></div>
-        <div class="t-item"><span class="t-date">2023</span><div><h4>Data Analyst · Careem</h4><p>Product analytics, A/B testing and automated reporting</p></div></div>
-        <div class="t-item"><span class="t-date">2022</span><div><h4>Data Analyst · Hundred Alpha</h4><p>Predictive models and Python/SQL automation</p></div></div>
+        <div class="t-item"><span class="t-date" data-i18n="ab.now">Now</span><div><h4 data-i18n="ab.r1">AI Automation Developer</h4><p data-i18n="ab.r1p">AI agents, n8n workflows and Voice AI for clients · Freelance</p></div></div>
+        <div class="t-item"><span class="t-date">2025</span><div><h4>Data Analyst · Halan Microfinance Bank</h4><p data-i18n="ab.r2p">Automated SQL reporting and n8n data workflows</p></div></div>
+        <div class="t-item"><span class="t-date">2024</span><div><h4>AGM, Data Management · Kantar</h4><p data-i18n="ab.r3p">Data operations and BI for large-scale research</p></div></div>
+        <div class="t-item"><span class="t-date">2023</span><div><h4>Data Analyst · Careem</h4><p data-i18n="ab.r4p">Product analytics, A/B testing and automated reporting</p></div></div>
+        <div class="t-item"><span class="t-date">2022</span><div><h4>Data Analyst · Hundred Alpha</h4><p data-i18n="ab.r5p">Predictive models and Python/SQL automation</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker" data-i18n="rv.k">Client reviews</p>
+        <h2 data-i18n="rv.h">What clients say</h2>
+        <p class="muted" data-i18n="rv.p">Verified reviews from my Fiverr orders.</p>
+      </div>
+      <div class="grid-2">
+        <figure class="card quote reveal">
+          <div class="star" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>“I really impressed with shube he deliver my order in a day scrap almost 200K data in a day I really love to work with him again nd again in future , 100% recommended”</blockquote>
+          <figcaption><b>zeeshanjarral_</b> · <span data-i18n="rv.src">Fiverr client</span> · 2023</figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="star" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>“its my second order with shoaib, i really love to work with shoaib and i recommend all of you who want to develop a automation bot shoaib is a best option. i will work with him again and again in future”</blockquote>
+          <figcaption><b>zeeshanjarral_</b> · <span data-i18n="rv.src2">Fiverr client, repeat order</span> · 2023</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -342,15 +375,15 @@
     <div class="wrap narrow">
       <div class="section-head reveal">
         <p class="kicker">FAQ</p>
-        <h2>Questions clients ask</h2>
+        <h2 data-i18n="fq.h">Questions clients ask</h2>
       </div>
       <div class="faq">
-        <details class="reveal"><summary>What kind of work can you automate?</summary><p>Anything repetitive that moves data between tools: lead finding and outreach, qualifying inbound calls with a Voice AI agent, invoice and document processing, reporting, CRM updates, content creation and internal alerts.</p></details>
-        <details class="reveal"><summary>Why n8n instead of Zapier or Make?</summary><p>n8n can be self-hosted, handles complex logic and AI agents well, and has no per-task pricing, so automations stay affordable as volume grows. If you already use Zapier or Make, I can work with that too.</p></details>
-        <details class="reveal"><summary>How long does a typical automation take?</summary><p>A focused workflow usually takes a few days to two weeks, depending on how many tools it touches. You get a fixed timeline and quote after the free audit.</p></details>
-        <details class="reveal"><summary>Do you work with clients in Saudi Arabia, the UAE, Canada and the US?</summary><p>Yes. I work remotely with clients across the Gulf, North America and Europe, and keep overlapping hours for calls.</p></details>
-        <details class="reveal"><summary>How much does it cost?</summary><p>Every project gets a fixed quote after a free 30-minute automation audit, so you know the cost and the expected time saved before anything is built.</p></details>
-        <details class="reveal"><summary>Is my data safe?</summary><p>Automations run on your own accounts and, where possible, your own n8n server. Credentials stay with you, and access is limited to what each workflow needs.</p></details>
+        <details class="reveal"><summary data-i18n="fq.1q">What kind of work can you automate?</summary><p data-i18n="fq.1a">Anything repetitive that moves data between tools: lead finding and outreach, qualifying inbound calls with a Voice AI agent, invoice and document processing, reporting, CRM updates, content creation and internal alerts.</p></details>
+        <details class="reveal"><summary data-i18n="fq.2q">Why n8n instead of Zapier or Make?</summary><p data-i18n="fq.2a">n8n can be self-hosted, handles complex logic and AI agents well, and has no per-task pricing, so automations stay affordable as volume grows. If you already use Zapier or Make, I can work with that too.</p></details>
+        <details class="reveal"><summary data-i18n="fq.3q">How long does a typical automation take?</summary><p data-i18n="fq.3a">A focused workflow usually takes a few days to two weeks, depending on how many tools it touches. You get a fixed timeline and quote after the free audit.</p></details>
+        <details class="reveal"><summary data-i18n="fq.4q">Do you work with clients in the Gulf, North America and Europe?</summary><p data-i18n="fq.4a">Yes. I work remotely with clients in Saudi Arabia, the UAE, Canada, the US and Europe, and keep overlapping hours for calls.</p></details>
+        <details class="reveal"><summary data-i18n="fq.5q">How much does it cost?</summary><p data-i18n="fq.5a">Every project gets a fixed quote after a free 30-minute automation audit, so you know the cost and the expected time saved before anything is built.</p></details>
+        <details class="reveal"><summary data-i18n="fq.6q">Is my data safe?</summary><p data-i18n="fq.6a">Automations run on your own accounts and, where possible, your own n8n server. Credentials stay with you, and access is limited to what each workflow needs.</p></details>
       </div>
     </div>
   </section>
@@ -359,33 +392,34 @@
   <section class="section contact" id="contact">
     <div class="wrap contact-grid">
       <div class="contact-copy reveal">
-        <p class="kicker">Free automation audit</p>
-        <h2>Tell me what's eating your team's week.</h2>
-        <p class="muted">I'll reply within 24 hours with how I'd automate it, and whether it's worth it.</p>
+        <p class="kicker" data-i18n="ct.k">Free automation audit</p>
+        <h2 data-i18n="ct.h">Tell me what's eating your team's week.</h2>
+        <p class="muted" data-i18n="ct.p">I'll reply within 24 hours with how I'd automate it, and whether it's worth it.</p>
         <ul class="direct">
           <li><a href="mailto:hafizsohaib478@gmail.com">✉ hafizsohaib478@gmail.com</a></li>
           <li><a href="https://wa.me/923122960248" target="_blank" rel="noopener">✆ WhatsApp +92 312 296 0248</a></li>
           <li><a href="https://www.linkedin.com/in/muhammadsohaib-ai/" target="_blank" rel="noopener">in LinkedIn</a></li>
-          <li><a href="https://github.com/Shubeetheanalyst" target="_blank" rel="noopener">⌘ GitHub (open-source workflows)</a></li>
+          <li><a href="https://www.fiverr.com/shubetheanalyst" target="_blank" rel="noopener">★ <span data-i18n="ct.fv">Prefer Fiverr? Order through my gigs</span></a></li>
+          <li><a href="https://github.com/Shubeetheanalyst" target="_blank" rel="noopener">⌘ <span data-i18n="ct.gh">GitHub (open-source workflows)</span></a></li>
         </ul>
       </div>
       <form class="form card reveal" id="lead-form" novalidate>
         <div class="f-row">
-          <label>Name<input name="name" required autocomplete="name"></label>
-          <label>Work email<input name="email" type="email" required autocomplete="email"></label>
+          <label><span data-i18n="f.name">Name</span><input name="name" required autocomplete="name"></label>
+          <label><span data-i18n="f.email">Work email</span><input name="email" type="email" required autocomplete="email"></label>
         </div>
         <div class="f-row">
-          <label>Company<input name="company" autocomplete="organization"></label>
-          <label>Budget
+          <label><span data-i18n="f.company">Company</span><input name="company" autocomplete="organization"></label>
+          <label><span data-i18n="f.budget">Budget</span>
             <select name="budget">
-              <option value="">Select…</option>
-              <option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $5,000</option><option>$5,000+</option><option>Not sure yet</option>
+              <option value="" data-i18n="f.select">Select…</option>
+              <option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $5,000</option><option>$5,000+</option><option value="Not sure yet" data-i18n="f.notsure">Not sure yet</option>
             </select>
           </label>
         </div>
-        <label>What would you like to automate?<textarea name="message" rows="5" required placeholder="e.g. We copy leads from forms into our CRM and follow up by hand…"></textarea></label>
+        <label><span data-i18n="f.msg">What would you like to automate?</span><textarea name="message" rows="5" required data-i18n-ph="f.ph" placeholder="e.g. We copy leads from forms into our CRM and follow up by hand…"></textarea></label>
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn btn-primary btn-block" type="submit">Send and book my free audit →</button>
+        <button class="btn btn-primary btn-block" type="submit"><span data-i18n="f.send">Send and book my free audit</span> <span class="arr" aria-hidden="true">→</span></button>
         <p class="form-note" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -394,12 +428,16 @@
 
 <footer class="footer">
   <div class="wrap foot">
-    <p>© <span id="yr"></span> Muhammad Sohaib · AI Automation Developer · Karachi, working worldwide</p>
+    <p>© <span id="yr"></span> Muhammad Sohaib · <span data-i18n="ft.foot">AI Automation Developer · Karachi, working worldwide</span></p>
     <nav aria-label="Services"><a href="/n8n-automation-services/">n8n Services</a><a href="/ai-agent-development/">AI Agents</a><a href="/voice-ai-agents/">Voice AI</a><a href="/lead-generation-automation/">Lead Gen</a><a href="/ai-automation-saudi-arabia-uae/">Saudi Arabia &amp; UAE</a><a href="/ai-automation-canada-usa/">Canada &amp; USA</a><a href="/ai-graphic-designer/">AI Graphic Designer</a></nav>
-    <nav aria-label="Footer"><a href="https://github.com/Shubeetheanalyst" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/muhammadsohaib-ai/" target="_blank" rel="noopener">LinkedIn</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer"><a href="https://github.com/Shubeetheanalyst" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/muhammadsohaib-ai/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.fiverr.com/shubetheanalyst" target="_blank" rel="noopener">Fiverr</a><a href="#contact" data-i18n="nav.contact">Contact</a></nav>
   </div>
 </footer>
 
-<script src="assets/js/main.js" defer></script>
+<a class="wa-float" href="https://wa.me/923122960248" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<button class="to-top" aria-label="Back to top">↑</button>
+
+<script src="assets/js/i18n.js?v=2" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>
