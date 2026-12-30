@@ -317,3 +317,15 @@ h1,h2,h3{overflow-wrap:break-word}
 .t-item h4{overflow-wrap:break-word;hyphens:auto}
 @media (max-width:480px){.about-id{flex-direction:column;align-items:flex-start}.t-item{grid-template-columns:48px 1fr}}
 @media (max-width:760px){.c2{display:none}.c1{bottom:58px}}
+/* landing page articles */
+.prose{margin-top:60px}.prose h2{font-size:1.8rem;margin-bottom:16px}
+.prose p{color:var(--muted);margin-top:14px}.prose p strong,.prose li strong{color:var(--text)}
+.prose p a,.prose li a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.prose .checks,.prose .num{margin-top:20px}.prose .faq{margin-top:22px}.prose .faq p{margin-top:0}
+.num{padding-inline-start:24px;display:grid;gap:12px;color:var(--muted)}.num li{padding-inline-start:6px}.num li::marker{color:var(--accent);font-weight:700}
+.shot-fig{margin-top:24px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--shot)}
+.shot-fig img{width:100%;height:auto}.shot-fig figcaption{padding:12px 16px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line)}
+.tbl{overflow-x:auto;margin-top:20px;border:1px solid var(--line);border-radius:14px}
+.tbl table{width:100%;min-width:560px;border-collapse:collapse;font-size:.94rem}
+.tbl th,.tbl td{padding:13px 16px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}.tbl tbody tr:last-child>*{border-bottom:0}
+.tbl thead th{background:var(--glass);color:var(--text)}.tbl tbody th{color:var(--text);font-weight:600}.tbl td{color:var(--muted)}
